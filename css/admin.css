@@ -1,0 +1,206 @@
+body {
+    background-color: #003C8F;
+}
+.sidebar {
+    background-color: #F9BB23;
+    width: 200px;
+    height: 100vh;
+    padding: 40px 0 60px 0;
+    position: fixed;
+    overflow-y: auto; 
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.sidebar a {
+    display: block;
+    text-align: left;
+    padding: 15px;
+    color: #000;
+    text-decoration: none;
+}
+.sidebar a:hover {
+    background-color: #FCE425;
+}
+a.active {
+    background-color: #FCE425;
+    padding: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.dashboard-content {
+    margin-left: 210px;
+    padding: 20px;
+}
+.card-summary {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border: 2px solid #0e0a0a;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    margin-bottom: 20px;
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    box-shadow: -6px 6px 0 #F9BB23;
+}
+.total-feedback, .total-offices {
+    box-shadow: -6px 6px 0 #043D06;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.total-feedback:hover, .total-offices:hover {
+    transform: scale(1.05);
+    box-shadow: -6px 6px 0 #FCE425;
+}
+.total-positive {
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    box-shadow: -6px 6px 0 #4caf50;
+}
+.total-negative {
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    box-shadow: -6px 6px 0 #f44336;
+}
+.total-neutral {
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    box-shadow: -6px 6px 0 #9e9e9e;
+}
+.stat{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.stat-change {
+    font-size: 0.9rem;
+    color: green;
+}
+.chart-card {
+    border-radius: 8px;
+    border: 1px solid #e8eef2;
+    padding: 16px;
+    background: white;
+}
+.small-muted {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+.dot {
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    display:inline-block;
+    margin-right:6px;
+}
+.legend-item {
+    font-size: 0.85rem;
+    color:#444;
+    margin-right: 12px;
+}
+.card-title {
+    font-weight:700;
+    margin-bottom: 6px; 
+}
+.chart-container {
+    position: relative;
+    height:250px; }
+canvas {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+}
+.logo{
+    width: 150px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+.common-word-container {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: -6px 6px 0 #F9BB23;
+}
+.common-word-container h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+.office-container {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 2px solid #0e0a0a;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-shadow: -6px 6px 0 #F9BB23;
+}
+.office-container h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tag {
+    color: white;
+    border-radius: 10px;
+    padding: 5px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: lowercase;
+}
+.cyan { background-color: #00bcd4; }
+.blue { background-color: #2196f3; }
+.red { background-color: #e53935; }
+.purple { background-color: #9c27b0; }
+.orange { background-color: #ff9800; }
+.brown { background-color: #795548; }
+.green { background-color: #4caf50; }
+.gray { background-color: #757575; }
+
+#sidebarToggle {
+    display: none;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -220px;
+        width: 200px;
+        height: 100%;
+        z-index: 1000;
+    }
+    .sidebar.show {
+        left: 0;
+    }
+    .dashboard-content {
+        margin-left: 0 !important;
+    }
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    .stat-change {
+        font-size: 0.8rem;
+    }
+    #sidebarToggle {
+        display: inline-block;
+        color: #fff;
+    }
+}

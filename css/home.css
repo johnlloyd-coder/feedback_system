@@ -1,0 +1,119 @@
+body{
+    background-color: #003C8F;
+}
+.navbar {
+    background: #F9BB23;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    color: #043D06;
+}
+.navbar-nav .nav-link {
+    color: #043D06;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #fff;
+}
+.logo {
+    width: 30px;
+    border-radius: 50%;
+    display: block;
+    margin-left: 9px;
+    filter: drop-shadow(0 0 2px #043D06) drop-shadow(0 0 2px #043D06);
+}
+.rad-logo {
+    width: 50px;
+    display: block;
+    filter: drop-shadow(0 0 2px #043D06) drop-shadow(0 0 2px #043D06);
+}
+.dashboard-content {
+    padding: 160px 20px 20px 20px;
+}
+.dashboard, .filters {
+    padding: 20px;
+}
+.feedback-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: -6px 6px 0 #043D06;
+    padding: 20px;
+    min-height: 230px; 
+    width: 100%;
+    margin-bottom: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.feedback-card:hover {
+    transform: scale(1.05);
+    box-shadow: -6px 6px 0 #FCE425;
+}
+.feedback-card .header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.feedback-card h6 {
+    margin: 0;
+    font-weight: bold;
+}
+.office {
+    font-size: 0.9rem;
+    color: #666;
+}
+.campus {
+    font-size: 0.9rem;
+    color: #666;
+}
+.emoji {
+    color: #f1c40f;
+    margin-left: auto;
+}
+.feedback-card .footer {
+    font-size: 0.85rem;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.navbar-toggler {
+    background: none;
+    border: none;
+}
+.navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width: 900px) {
+    .brand-group .navbar-brand {
+        font-size: 15px !important;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .brand-group {
+        text-align: center;
+    }
+    .brand-group .d-flex {
+        justify-content: start !important;
+    }
+    .navbar-collapse {
+        background-color: #F9BB23;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .navbar-nav {
+        margin-right: 25px;
+        align-items: start;
+        font-size: 15px !important
+    }
+    .dashboard-content {
+        padding: 180px 20px 20px 20px;
+    }
+}

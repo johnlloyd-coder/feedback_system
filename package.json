@@ -1,0 +1,22 @@
+{
+  "type": "module",
+  "name": "capstone_new_panel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "includes/server.js",
+  "scripts": {
+    "start": "node includes/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@iamtraction/google-translate": "^2.0.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "franc": "^6.2.0",
+    "mysql2": "^3.15.3",
+    "natural": "^8.1.0",
+    "sentiment": "^5.0.2"
+  }
+}

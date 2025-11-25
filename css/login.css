@@ -1,0 +1,282 @@
+body{
+    background-color: #003C8F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    padding: 200px 20px 0 20px;
+}
+.navbar {
+    background: #F9BB23;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    color: #043D06;
+}
+.navbar-nav .nav-link {
+    color: #043D06;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #fff;
+}
+.logo {
+    width: 30px;
+    border-radius: 50%;
+    display: block;
+    margin-left: 9px;
+    filter: drop-shadow(0 0 2px #043D06) drop-shadow(0 0 2px #043D06);
+}
+.rad-logo {
+    width: 50px;
+    display: block;
+    filter: drop-shadow(0 0 2px #043D06) drop-shadow(0 0 2px #043D06);
+}
+.container{
+    background-color: #fff;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+    width: 768px;
+    max-width: 100%;
+    min-height: 480px;
+}
+.container p{
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.3px;
+    margin: 20px 0;
+}
+.container span{
+    font-size: 12px;
+}
+.container a{
+    color: #333;
+    font-size: 13px;
+    text-decoration: none;
+    margin: 15px 0 10px;
+}
+.container button{
+    background-color: #003C8F;
+    color: #fff;
+    font-size: 12px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.container button.hidden{
+    background-color: transparent;
+    border-color: #fff;
+}
+.container form{
+    position: relative;
+    background-color: #FCE425;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    height: 100%;
+}
+.container form::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        linear-gradient(rgba(252, 228, 37, 0.6), rgba(252, 228, 37, 0.6)),
+        url("../images/sunn_nb.png") center/cover no-repeat;
+    background-size: 100%;
+    opacity: 1;
+    z-index: 0;
+}
+.container form * {
+    position: relative;
+    z-index: 1;
+}
+.container input{
+    background-color: #eee;
+    border: none;
+    margin: 8px 0;
+    padding: 10px 15px;
+    font-size: 13px;
+    border-radius: 5px;
+    width: 100%;
+    outline: none;
+}
+.form-container{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+}
+.sign-in-staff{
+    left: 0;
+    width: 50%;
+    z-index: 2;
+}
+.container.active .sign-in-staff{
+    transform: translateX(100%);
+}
+.sign-in-admin{
+    left: 0;
+    width: 50%;
+    opacity: 0;
+    z-index: 1;
+}
+.container.active .sign-in-admin{
+    transform: translateX(100%);
+    opacity: 1;
+    z-index: 5;
+    animation: move 0.6s;
+}
+
+@keyframes move{
+    0%, 49.99%{
+        opacity: 0;
+        z-index: 1;
+    }
+    50%, 100%{
+        opacity: 1;
+        z-index: 5;
+    }
+}
+.toggle-container{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    border-radius: 150px 0 0 100px;
+    z-index: 1000;
+}
+.container.active .toggle-container{
+    transform: translateX(-100%);
+    border-radius: 0 150px 100px 0;
+}
+.toggle{
+    background-color: #043D06;
+    height: 100%;
+    color: #fff;
+    position: relative;
+    left: -100%;
+    height: 100%;
+    width: 200%;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+.container.active .toggle{
+    transform: translateX(50%);
+}
+.toggle-panel{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 30px;
+    text-align: center;
+    top: 0;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+.toggle-left{
+    transform: translateX(-200%);
+}
+.container.active .toggle-left{
+    transform: translateX(0);
+}
+.toggle-right{
+    right: 0;
+    transform: translateX(0);
+}
+.container.active .toggle-right{
+    transform: translateX(200%);
+}
+.navbar-toggler {
+    background: none;
+    border: none;
+}
+.navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width: 900px) {
+    .brand-group .navbar-brand {
+        font-size: 15px !important;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    .brand-group {
+        text-align: center;
+    }
+    .brand-group .d-flex {
+        justify-content: start !important;
+    }
+    .navbar-collapse {
+        background-color: #F9BB23;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .navbar-nav {
+        margin-right: 25px;
+        align-items: start;
+        font-size: 15px !important
+    }
+    body {
+        padding: 100px 20px 0 20px;
+    }
+    .container{
+        width: 768px;
+        max-width: 100%;
+        min-height: 280px;
+    }
+    .container h1 {
+        font-size: 1rem;
+    }
+    .container p{
+        font-size: 8px;
+        line-height: 20px;
+        letter-spacing: 0.3px;
+        margin: 20px 0;
+    }
+    .container span{
+        font-size: 12px;
+    }
+    .container a{
+        color: #333;
+        font-size: 13px;
+        text-decoration: none;
+        margin: 15px 0 10px;
+    }
+    .container input{
+        padding: 5px 10px;
+        font-size: 0.5rem;
+        border-radius: 5px;
+        width: 100%;
+        outline: none;
+    }
+    .container button{
+        font-size: 0.5rem;
+        padding: 5px;
+        width: 100px;
+    }
+}
